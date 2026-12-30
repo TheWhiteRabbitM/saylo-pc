@@ -1,0 +1,24 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["src/**/index.{ts,tsx}"],
+  "project": ["src/**/*.{js,ts,tsx,css}", "main/**/*.{js,ts,tsx}"],
+  "ignoreBinaries": [],
+  "ignoreDependencies": ["@svgr/plugin-svgo", "babel-plugin-react-compiler", "eslint-module-utils", "react-refresh"],
+  "tailwind": true,
+  "typescript": true,
+  "vitest": {
+    "config": ["./vitest.config.ts", "./vitest.main.config.ts"]
+  },
+  "vite": {
+    "config": [
+      "./vite.config.renderer.ts",
+      "./vite.config.main.ts",
+      "./vite.config.preload.ts",
+      "./vite.config.call-window-preload.ts"
+    ]
+  },
+  "prettier": true,
+  "eslint": true,
+  "lint-staged": true,
+  "electron-builder": false
+}

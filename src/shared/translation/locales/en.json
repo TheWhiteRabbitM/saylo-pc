@@ -1,0 +1,295 @@
+{
+  "common": {
+    "action": {
+      "back": "Back",
+      "cancel": "Cancel",
+      "copied": "Copied",
+      "copyFailed": "Copy failed",
+      "copyText": "Copy Text",
+      "downloadLogs": "Download Logs",
+      "reply": "Reply",
+      "retry": "Retry",
+      "writeMessage": "Write a message..."
+    },
+    "aria": {
+      "clear": "Clear",
+      "close": "Close"
+    },
+    "error": {
+      "logsHelpText": "Save the logs and attach them when you report the problem.",
+      "somethingWentWrong": "Oops! Something Went Wrong",
+      "tryAgain": "Please try again or come back later"
+    },
+    "status": {
+      "unknownUser": "Unknown user"
+    }
+  },
+  "feature": {
+    "appShell": {
+      "openChats": "Open chats"
+    },
+    "call": {
+      "audioCall": "Audio call",
+      "returnToCall": "Return to call",
+      "videoCall": "Video call"
+    },
+    "chat": {
+      "attachment": {
+        "download": "Get from phone",
+        "downloading": "Your phone is still downloading this file. Try again in a moment.",
+        "failed": "The transfer stopped. Try again.",
+        "notStored": "Your phone doesn't have this file. Open the chat there to download it, then try again.",
+        "offline": "Open SayLo on your phone, then try again.",
+        "save": "Save",
+        "tooLarge": "This file is too large for the PC app. Open it on your phone."
+      },
+      "blockUser": "Block user",
+      "blockedNotice": "You won't receive any messages or requests until you unblock {name}.",
+      "call": {
+        "subtitle": {
+          "openToCall": "Open SayLo on your phone to call",
+          "openToCallAgain": "Open SayLo on your phone to call again",
+          "openToCallBack": "Open SayLo on your phone to call back",
+          "openToReturn": "Open SayLo on your phone to return",
+          "tapToCall": "Tap to call",
+          "tapToCallAgain": "Tap to call again",
+          "tapToCallBack": "Tap to call back",
+          "tapToReturn": "Tap to return"
+        },
+        "title": {
+          "canceledVideo": "Canceled Video Call",
+          "canceledVoice": "Canceled Voice Call",
+          "incomingVideo": "Incoming Video Call",
+          "incomingVoice": "Incoming Voice Call",
+          "missedVideo": "Missed Video Call",
+          "missedVoice": "Missed Voice Call",
+          "ongoingVideo": "Ongoing Video Call",
+          "ongoingVoice": "Ongoing Voice Call",
+          "outgoingVideo": "Outgoing Video Call",
+          "outgoingVoice": "Outgoing Voice Call",
+          "video": "Video Call",
+          "voice": "Voice Call"
+        }
+      },
+      "composer": {
+        "send": "Send"
+      },
+      "currentMessage": "Current",
+      "disappearing": "Messages disappear after {duration}",
+      "earlierVersion": "Earlier version",
+      "editHistory": "Edit History",
+      "editMessage": "Edit",
+      "edited": "(edited)",
+      "editingMessage": "Editing message",
+      "fullscreenTitle": "Chats",
+      "inChatSearch": {
+        "noMatches": "No matching messages",
+        "placeholder": "Search in chat..."
+      },
+      "leaveChat": "Leave chat",
+      "messageActions": "Message actions",
+      "moreReactions": "More reactions",
+      "noChatSelected": "No chat selected",
+      "noChatsYet": "No chats yet",
+      "noMessages": "No Messages Yet",
+      "noResults": "No results found for \"{query}\"",
+      "notice": {
+        "payment": "Payment. SayLo for PC doesn't handle payments.",
+        "unsupported": "This message can't be shown here. Open SayLo on your phone.",
+        "viewOnce": "View-once message. Open it in SayLo on your phone."
+      },
+      "photo": {
+        "attach": "Add a photo",
+        "cancel": "Cancel",
+        "declined": "You said no on your phone. Press send to ask again.",
+        "drop": "Drop the photo here",
+        "network": "The photo wasn't uploaded. Check your connection, then press send to try again.",
+        "noAllowance": "Your phone can't allow more photos right now. Try again later, or send it from the phone.",
+        "notAnImage": "This file can't be sent as a photo.",
+        "oneAtATime": "Send one photo at a time.",
+        "phoneUnavailable": "Your phone didn't answer. Open SayLo on your phone, make sure it's up to date, then press send again.",
+        "preparing": "Preparing the photo…",
+        "remove": "Remove the photo",
+        "sendFailed": "The photo wasn't sent. Press send to try again.",
+        "tooLarge": "This photo is too large.",
+        "uploading": "Sending the photo…",
+        "waitingForPhone": "Open SayLo on your phone and allow this computer to store files."
+      },
+      "preview": {
+        "contactAdded": "Contact added",
+        "file": "File",
+        "leftChat": "Left the chat",
+        "payment": "Payment",
+        "photo": "Photo",
+        "reply": "Reply",
+        "unsupported": "Open SayLo on your phone to see this",
+        "video": "Video",
+        "viewOnce": "View-once message",
+        "voiceMessage": "Voice message"
+      },
+      "reactions": {
+        "you": "You"
+      },
+      "recent": "Recent",
+      "replyTo": "Reply to {name}",
+      "replyToYourself": "Reply to yourself",
+      "request": {
+        "accept": "Accept",
+        "banner": "Add <b>{name}</b> to your contacts to accept the chat request.<br></br>They won't know you've seen their message until you accept.",
+        "cancel": "Cancel",
+        "cancelBody": "{name} will no longer see your request.",
+        "cancelRequest": "Cancel request",
+        "cancelTitle": "Cancel request?",
+        "cancelledByPeer": "<b>{name}</b> cancelled this chat request.",
+        "decline": "Decline",
+        "declineBody": "Message request from {name}",
+        "declineTitle": "Decline Message Request?",
+        "declinedToast": "Request from {name} was declined",
+        "entryTitle": "Message requests",
+        "inviteFailed": "Could not send the invitation. Check your connection and try again.",
+        "inviteHint": "You can only send one message in this invitation",
+        "inviteTitle": "Invite {name} to chat",
+        "keepRequest": "Keep request",
+        "leftChat": "{name} left the chat",
+        "listHint": "Message requests from people who aren't in your contact list appear here",
+        "messageHidden": "Message hidden",
+        "messageHiddenFull": "Message hidden based on your default settings",
+        "peerApproved": "{name} approved message request",
+        "viewMessage": "View message",
+        "waitForAccept": "Wait for <b>{name}</b> to accept your request message before sending the next message.",
+        "youApproved": "You approved the request",
+        "youSent": "<b>You</b> sent message request"
+      },
+      "roomActions": "Chat actions",
+      "scroll": {
+        "region": "Messages",
+        "toBottom": "Scroll to latest",
+        "toReaction": "Scroll to reaction"
+      },
+      "search": "Search",
+      "searchByUsernameOrMessages": "Search by username or in messages",
+      "searchChatsAndContacts": "Chats and contacts",
+      "searchMessages": "Messages",
+      "searchNext": "Next match",
+      "searchPrevious": "Previous match",
+      "selectChatToView": "Select a chat to view the conversation",
+      "sendFailed": "The message wasn't sent. Check your connection and try again.",
+      "sendMessageToBegin": "Send a message to begin the conversation",
+      "settings": {
+        "hideByDefault": "Hide message requests by default",
+        "hideByDefaultHint": "New requests stay hidden until you open them and tap View message",
+        "messageRequestsSection": "Message requests",
+        "subtitle": "Manage how chats and message requests behave",
+        "title": "Chats"
+      },
+      "syncStatus": {
+        "error": {
+          "subtitle": "Restart SayLo on your phone and here",
+          "title": "Sync failed"
+        },
+        "outOfSync": {
+          "subtitle": "Open SayLo on your phone to sync messages",
+          "title": "Messages may be out of sync"
+        },
+        "synced": {
+          "subtitle": "Your phone is connected",
+          "title": "Messages are up to date"
+        },
+        "syncing": {
+          "subtitle": "Copying messages from your phone…",
+          "title": "Getting latest messages"
+        }
+      },
+      "unblock": "Unblock",
+      "unblockUser": "Unblock user",
+      "viewEditHistory": "View Edit History",
+      "yourChatsWillAppear": "Your chats will appear here"
+    },
+    "languageSettings": {
+      "locale": {
+        "de": "German",
+        "en": "English",
+        "es": "Spanish",
+        "fr": "French",
+        "it": "Italian"
+      },
+      "title": "Language"
+    },
+    "notifications": {
+      "appName": "SayLo",
+      "enabled": "Show notifications",
+      "enabledHint": "They only arrive while SayLo is open on this computer.",
+      "newMessage": "New message",
+      "showsText": "Show name and message",
+      "showsTextHint": "When off, a notification only says that a message arrived.",
+      "subtitle": "What SayLo shows when a message arrives",
+      "title": "Notifications"
+    },
+    "onboarding": {
+      "completingPairing": "Completing pairing…",
+      "connection": {
+        "accountSetup": {
+          "subtitle": "Please try again later",
+          "title": "Your account is still being set up"
+        },
+        "offline": {
+          "subtitle": "Check internet connection and try again",
+          "title": "You're offline"
+        },
+        "reaching": {
+          "subtitle": "Trying to reach the network again",
+          "title": "Reconnecting…"
+        },
+        "restored": {
+          "subtitle": "Internet connection restored",
+          "title": "Reconnecting…"
+        }
+      },
+      "error": "Something went wrong while connecting to your phone",
+      "errorNoFreeSlotsDescription": "You can't add more devices. Remove one in SayLo on your phone, then try again.",
+      "errorNoFreeSlotsTitle": "Limit Reached",
+      "errorTitle": "Pairing didn't work",
+      "pairingCode": "Pairing code",
+      "signIn": {
+        "description": "Your chats open here once your phone approves this computer.",
+        "openApp": "Open SayLo on your phone",
+        "openLinkedDevices": "Go to Settings, then Connected devices",
+        "privacy": "Your recovery phrase stays on your phone. This computer receives the key that reads your chats, so only connect a computer you trust.",
+        "scan": "Tap “Scan QR code” and point it at this screen",
+        "scanHint": "Use the scanner inside SayLo, not the phone's camera app.",
+        "title": "Connect SayLo on your phone"
+      },
+      "waitingForCode": "Waiting for a code"
+    },
+    "settings": {
+      "about": {
+        "license": "SayLo is an independent app and isn't affiliated with Parity or the official Polkadot app. It is free software under the GPL-3.0 license. Below are its source code and the project it is based on.",
+        "licenseTitle": "License",
+        "logsHint": "A technical file to attach when you report a problem. It stays on this computer until you send it.",
+        "privacy": "No SayLo servers, analytics or crash reports. Messages travel encrypted over the public Polkadot network, and calls connect the two devices directly, so the other person can see your internet address.",
+        "privacyTitle": "Privacy",
+        "title": "About",
+        "version": "SayLo for PC {version}"
+      },
+      "group": {
+        "account": "This computer",
+        "preferences": "Preferences"
+      },
+      "title": "Settings"
+    },
+    "userManager": {
+      "device": {
+        "account": "Account",
+        "keys": "The keys that read and send your chats, encrypted with your Windows account, and a copy of your messages. Your recovery phrase stays on your phone.",
+        "keysTitle": "What this computer holds",
+        "subtitle": "This computer shows the chats of the SayLo account on your phone",
+        "title": "Linked phone"
+      },
+      "unpair": {
+        "action": "Unlink this computer",
+        "confirmBody": "The keys and messages stored here are deleted. Your chats stay on your phone.",
+        "confirmTitle": "Unlink this computer?"
+      }
+    }
+  }
+}

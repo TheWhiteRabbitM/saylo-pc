@@ -1,0 +1,295 @@
+{
+  "common": {
+    "action": {
+      "back": "Atrás",
+      "cancel": "Cancelar",
+      "copied": "Copiado",
+      "copyFailed": "Error al copiar",
+      "copyText": "Copiar texto",
+      "downloadLogs": "Descargar registros",
+      "reply": "Responder",
+      "retry": "Reintentar",
+      "writeMessage": "Escribe un mensaje..."
+    },
+    "aria": {
+      "clear": "Borrar",
+      "close": "Cerrar"
+    },
+    "error": {
+      "logsHelpText": "Guarda los registros y adjúntalos al informar del problema.",
+      "somethingWentWrong": "Vaya, algo salió mal",
+      "tryAgain": "Inténtalo de nuevo o vuelve más tarde"
+    },
+    "status": {
+      "unknownUser": "Usuario desconocido"
+    }
+  },
+  "feature": {
+    "appShell": {
+      "openChats": "Abrir los chats"
+    },
+    "call": {
+      "audioCall": "Llamada de voz",
+      "returnToCall": "Volver a la llamada",
+      "videoCall": "Videollamada"
+    },
+    "chat": {
+      "attachment": {
+        "download": "Traer del teléfono",
+        "downloading": "Tu teléfono todavía está descargando este archivo. Inténtalo en un momento.",
+        "failed": "La transferencia se ha interrumpido. Inténtalo de nuevo.",
+        "notStored": "Este archivo no está en tu teléfono. Abre allí el chat para descargarlo e inténtalo de nuevo.",
+        "offline": "Abre SayLo en tu teléfono e inténtalo de nuevo.",
+        "save": "Guardar",
+        "tooLarge": "Este archivo es demasiado grande para la app del PC. Ábrelo en tu teléfono."
+      },
+      "blockUser": "Bloquear usuario",
+      "blockedNotice": "No recibirás mensajes ni solicitudes hasta que desbloquees a {name}.",
+      "call": {
+        "subtitle": {
+          "openToCall": "Abre SayLo en tu teléfono para llamar",
+          "openToCallAgain": "Abre SayLo en tu teléfono para llamar otra vez",
+          "openToCallBack": "Abre SayLo en tu teléfono para devolver la llamada",
+          "openToReturn": "Abre SayLo en tu teléfono para volver",
+          "tapToCall": "Toca para llamar",
+          "tapToCallAgain": "Toca para llamar de nuevo",
+          "tapToCallBack": "Toca para devolver la llamada",
+          "tapToReturn": "Toca para volver"
+        },
+        "title": {
+          "canceledVideo": "Videollamada cancelada",
+          "canceledVoice": "Llamada de voz cancelada",
+          "incomingVideo": "Videollamada entrante",
+          "incomingVoice": "Llamada de voz entrante",
+          "missedVideo": "Videollamada perdida",
+          "missedVoice": "Llamada de voz perdida",
+          "ongoingVideo": "Videollamada en curso",
+          "ongoingVoice": "Llamada de voz en curso",
+          "outgoingVideo": "Videollamada saliente",
+          "outgoingVoice": "Llamada de voz saliente",
+          "video": "Videollamada",
+          "voice": "Llamada de voz"
+        }
+      },
+      "composer": {
+        "send": "Enviar"
+      },
+      "currentMessage": "Actual",
+      "disappearing": "Los mensajes desaparecen después de {duration}",
+      "earlierVersion": "Versión anterior",
+      "editHistory": "Historial de ediciones",
+      "editMessage": "Editar",
+      "edited": "(editado)",
+      "editingMessage": "Editando mensaje",
+      "fullscreenTitle": "Chats",
+      "inChatSearch": {
+        "noMatches": "Ningún mensaje coincide",
+        "placeholder": "Buscar en el chat..."
+      },
+      "leaveChat": "Salir del chat",
+      "messageActions": "Acciones del mensaje",
+      "moreReactions": "Más reacciones",
+      "noChatSelected": "Ningún chat seleccionado",
+      "noChatsYet": "Todavía no hay chats",
+      "noMessages": "Todavía no hay mensajes",
+      "noResults": "No se encontraron resultados para «{query}»",
+      "notice": {
+        "payment": "Pago. SayLo para PC no gestiona pagos.",
+        "unsupported": "Este mensaje no se puede mostrar aquí. Abre SayLo en tu teléfono.",
+        "viewOnce": "Mensaje de una sola visualización. Ábrelo en SayLo en tu teléfono."
+      },
+      "photo": {
+        "attach": "Añadir una foto",
+        "cancel": "Cancelar",
+        "declined": "Lo has rechazado en el teléfono. Pulsa enviar para volver a pedirlo.",
+        "drop": "Suelta la foto aquí",
+        "network": "La foto no se ha subido. Comprueba la conexión y pulsa enviar para reintentarlo.",
+        "noAllowance": "Tu teléfono no puede autorizar más fotos ahora. Inténtalo más tarde o envíala desde el teléfono.",
+        "notAnImage": "Este archivo no se puede enviar como foto.",
+        "oneAtATime": "Envía una foto cada vez.",
+        "phoneUnavailable": "Tu teléfono no ha respondido. Abre SayLo en el teléfono, comprueba que esté actualizado y pulsa enviar otra vez.",
+        "preparing": "Preparando la foto…",
+        "remove": "Quitar la foto",
+        "sendFailed": "La foto no se ha enviado. Pulsa enviar para reintentarlo.",
+        "tooLarge": "Esta foto es demasiado grande.",
+        "uploading": "Enviando la foto…",
+        "waitingForPhone": "Abre SayLo en el teléfono y permite que este ordenador guarde archivos."
+      },
+      "preview": {
+        "contactAdded": "Contacto añadido",
+        "file": "Archivo",
+        "leftChat": "Ha salido del chat",
+        "payment": "Pago",
+        "photo": "Foto",
+        "reply": "Respuesta",
+        "unsupported": "Abre SayLo en tu teléfono para verlo",
+        "video": "Vídeo",
+        "viewOnce": "Mensaje de una sola visualización",
+        "voiceMessage": "Mensaje de voz"
+      },
+      "reactions": {
+        "you": "Tú"
+      },
+      "recent": "Reciente",
+      "replyTo": "Responder a {name}",
+      "replyToYourself": "Responderte a ti",
+      "request": {
+        "accept": "Aceptar",
+        "banner": "Añade a <b>{name}</b> a tus contactos para aceptar la solicitud de chat.<br></br>No sabrá que has visto su mensaje hasta que aceptes.",
+        "cancel": "Cancelar",
+        "cancelBody": "{name} ya no verá tu solicitud.",
+        "cancelRequest": "Cancelar solicitud",
+        "cancelTitle": "¿Cancelar la solicitud?",
+        "cancelledByPeer": "<b>{name}</b> canceló esta solicitud de chat.",
+        "decline": "Rechazar",
+        "declineBody": "Solicitud de mensaje de {name}",
+        "declineTitle": "¿Rechazar la solicitud de mensaje?",
+        "declinedToast": "Se rechazó la solicitud de {name}",
+        "entryTitle": "Solicitudes de mensaje",
+        "inviteFailed": "No se pudo enviar la invitación. Comprueba tu conexión e inténtalo de nuevo.",
+        "inviteHint": "Solo puedes enviar un mensaje en esta invitación",
+        "inviteTitle": "Invitar a {name} al chat",
+        "keepRequest": "Mantener solicitud",
+        "leftChat": "{name} abandonó el chat",
+        "listHint": "Aquí aparecen las solicitudes de mensaje de personas que no están en tu lista de contactos",
+        "messageHidden": "Mensaje oculto",
+        "messageHiddenFull": "Mensaje oculto según tus ajustes predeterminados",
+        "peerApproved": "{name} aprobó la solicitud de mensaje",
+        "viewMessage": "Ver mensaje",
+        "waitForAccept": "Espera a que <b>{name}</b> acepte tu solicitud antes de enviar el siguiente mensaje.",
+        "youApproved": "Has aprobado la solicitud",
+        "youSent": "<b>Tú</b> enviaste una solicitud de mensaje"
+      },
+      "roomActions": "Acciones del chat",
+      "scroll": {
+        "region": "Mensajes",
+        "toBottom": "Ir al último mensaje",
+        "toReaction": "Ir a la reacción"
+      },
+      "search": "Buscar",
+      "searchByUsernameOrMessages": "Buscar por nombre de usuario o en los mensajes",
+      "searchChatsAndContacts": "Chats y contactos",
+      "searchMessages": "Mensajes",
+      "searchNext": "Coincidencia siguiente",
+      "searchPrevious": "Coincidencia anterior",
+      "selectChatToView": "Selecciona un chat para ver la conversación",
+      "sendFailed": "El mensaje no se ha enviado. Comprueba la conexión e inténtalo de nuevo.",
+      "sendMessageToBegin": "Envía un mensaje para empezar la conversación",
+      "settings": {
+        "hideByDefault": "Ocultar las solicitudes de mensaje por defecto",
+        "hideByDefaultHint": "Las solicitudes nuevas permanecen ocultas hasta que las abras y pulses Ver mensaje",
+        "messageRequestsSection": "Solicitudes de mensaje",
+        "subtitle": "Gestiona cómo se comportan los chats y las solicitudes de mensaje",
+        "title": "Chats"
+      },
+      "syncStatus": {
+        "error": {
+          "subtitle": "Reinicia SayLo en tu teléfono y aquí",
+          "title": "Error de sincronización"
+        },
+        "outOfSync": {
+          "subtitle": "Abre SayLo en tu teléfono para sincronizar los mensajes",
+          "title": "Los mensajes pueden estar desincronizados"
+        },
+        "synced": {
+          "subtitle": "Tu teléfono está conectado",
+          "title": "Los mensajes están al día"
+        },
+        "syncing": {
+          "subtitle": "Copiando mensajes de tu teléfono…",
+          "title": "Obteniendo los últimos mensajes"
+        }
+      },
+      "unblock": "Desbloquear",
+      "unblockUser": "Desbloquear usuario",
+      "viewEditHistory": "Ver historial de ediciones",
+      "yourChatsWillAppear": "Tus chats aparecerán aquí"
+    },
+    "languageSettings": {
+      "locale": {
+        "de": "Alemán",
+        "en": "Inglés",
+        "es": "Español",
+        "fr": "Francés",
+        "it": "Italiano"
+      },
+      "title": "Idioma"
+    },
+    "notifications": {
+      "appName": "SayLo",
+      "enabled": "Mostrar notificaciones",
+      "enabledHint": "Solo llegan mientras SayLo está abierto en este ordenador.",
+      "newMessage": "Mensaje nuevo",
+      "showsText": "Mostrar nombre y mensaje",
+      "showsTextHint": "Si está desactivado, la notificación solo dice que ha llegado un mensaje.",
+      "subtitle": "Lo que muestra SayLo cuando llega un mensaje",
+      "title": "Notificaciones"
+    },
+    "onboarding": {
+      "completingPairing": "Completando el emparejamiento…",
+      "connection": {
+        "accountSetup": {
+          "subtitle": "Inténtalo de nuevo más tarde",
+          "title": "Tu cuenta aún se está configurando"
+        },
+        "offline": {
+          "subtitle": "Comprueba tu conexión a internet e inténtalo de nuevo",
+          "title": "Estás sin conexión"
+        },
+        "reaching": {
+          "subtitle": "Intentando llegar a la red de nuevo",
+          "title": "Reconectando…"
+        },
+        "restored": {
+          "subtitle": "Conexión a internet restablecida",
+          "title": "Reconectando…"
+        }
+      },
+      "error": "Algo ha fallado al conectar con tu teléfono",
+      "errorNoFreeSlotsDescription": "No puedes añadir más dispositivos. Quita uno en SayLo en tu teléfono e inténtalo de nuevo.",
+      "errorNoFreeSlotsTitle": "Límite alcanzado",
+      "errorTitle": "No se ha podido vincular",
+      "pairingCode": "Código de emparejamiento",
+      "signIn": {
+        "description": "Tus chats se abren aquí cuando tu teléfono aprueba este ordenador.",
+        "openApp": "Abre SayLo en tu teléfono",
+        "openLinkedDevices": "Ve a Ajustes y luego a Dispositivos conectados",
+        "privacy": "Tu frase de recuperación se queda en tu teléfono. Este ordenador recibe la clave que lee tus chats: conecta solo un ordenador de confianza.",
+        "scan": "Toca «Escanear código QR» y apunta a esta pantalla",
+        "scanHint": "Usa el escáner de SayLo, no la cámara del teléfono.",
+        "title": "Conecta SayLo en tu teléfono"
+      },
+      "waitingForCode": "Esperando un código"
+    },
+    "settings": {
+      "about": {
+        "license": "SayLo es una app independiente y no está afiliada a Parity ni a la app oficial de Polkadot. Es software libre con licencia GPL-3.0. Abajo están su código y el proyecto en el que se basa.",
+        "licenseTitle": "Licencia",
+        "logsHint": "Un archivo técnico para adjuntar al informar de un problema. Se queda en este ordenador hasta que lo envíes.",
+        "privacy": "Sin servidores de SayLo, estadísticas ni informes automáticos. Los mensajes viajan cifrados por la red pública Polkadot. Las llamadas conectan los dos dispositivos directamente, así que la otra persona puede ver tu dirección de internet.",
+        "privacyTitle": "Privacidad",
+        "title": "Acerca de",
+        "version": "SayLo para PC {version}"
+      },
+      "group": {
+        "account": "Este ordenador",
+        "preferences": "Preferencias"
+      },
+      "title": "Ajustes"
+    },
+    "userManager": {
+      "device": {
+        "account": "Cuenta",
+        "keys": "Las claves que leen y envían tus chats, cifradas con tu cuenta de Windows, y una copia de tus mensajes. Tu frase de recuperación se queda en tu teléfono.",
+        "keysTitle": "Qué guarda este ordenador",
+        "subtitle": "Este ordenador muestra los chats de la cuenta SayLo de tu teléfono",
+        "title": "Teléfono vinculado"
+      },
+      "unpair": {
+        "action": "Desvincular este ordenador",
+        "confirmBody": "Se eliminan las claves y los mensajes guardados aquí. Tus chats se quedan en tu teléfono.",
+        "confirmTitle": "¿Desvincular este ordenador?"
+      }
+    }
+  }
+}

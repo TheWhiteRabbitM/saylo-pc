@@ -1,0 +1,10 @@
+<svg width="52" height="71" viewBox="28 19 52 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="saylo-shackle" gradientUnits="userSpaceOnUse" x1="0" y1="21" x2="0" y2="50"><stop stop-color="#5B8CFF"/><stop offset="1" stop-color="#3060EE"/></linearGradient>
+    <linearGradient id="saylo-body" gradientUnits="userSpaceOnUse" x1="0" y1="46" x2="0" y2="88"><stop stop-color="#5B8CFF"/><stop offset="1" stop-color="#1E40D8"/></linearGradient>
+  </defs>
+  <path d="M41 50V38a13 13 0 0 1 26 0V50" fill="none" stroke="url(#saylo-shackle)" stroke-width="8"/>
+  <path d="M39 46H69A9 9 0 0 1 78 55V67A9 9 0 0 1 69 76H50L35 88L37 75.77A9 9 0 0 1 30 67V55A9 9 0 0 1 39 46Z" fill="url(#saylo-body)"/>
+  <rect x="34" y="50" width="40" height="22" rx="6" fill="none" stroke="#22C3E6" stroke-opacity=".75" stroke-width="1.6"/>
+  <path d="M50.8 69L52.2 62.23A4.6 4.6 0 1 1 55.8 62.23L57.2 69Z" fill="#F5F8FF"/>
+</svg>
